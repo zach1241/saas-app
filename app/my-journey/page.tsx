@@ -1,7 +1,7 @@
 import React from "react";
 import { Button } from "@/components/ui/button";
 
-const MyJourney = () => {
+const Profile = () => {
     return (
         <div>
             <h1 className="text-2xl underline">Welcome to my Journey Page!</h1>
@@ -10,4 +10,4 @@ const MyJourney = () => {
     );
 }
 
-export default MyJourney;
+export default Profile;
